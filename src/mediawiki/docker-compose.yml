@@ -1,0 +1,89 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official MediaWiki image (mediawiki on Docker
+    # Hub, the Docker Official Image built by the
+    # wikimedia/mediawiki-docker project), Apache
+    # variant, version-pinned to 1.47.0 for amd64
+    # and arm64 (verified from the registry index),
+    # not latest. Apache + PHP + MediaWiki run in
+    # one container; choosing SQLite in the web
+    # installer needs no external database (the
+    # image prepares /var/www/data for it and the
+    # installer defaults the SQLite data directory
+    # there, verified live).
+    image: mediawiki:1.47.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder holds config/ (the
+      # LocalSettings.php the installer generates),
+      # images/ (uploaded files) and sqlite/ (the
+      # SQLite database files). An empty folder is
+      # safe: first start serves the MediaWiki
+      # installer (verified live). The installer
+      # does not write LocalSettings.php itself; it
+      # offers it as a download, and the user puts
+      # the downloaded file into the config/
+      # subfolder, where the entrypoint wrapper's
+      # symlink picks it up with no restart needed
+      # (verified live). Back the whole folder up
+      # with the rest of the NAS data and keep it
+      # private: LocalSettings.php holds the wiki
+      # secret key.
+      - /Volume1/DockerAppData/__APP_ID__/data/config:/mw-config
+      - /Volume1/DockerAppData/__APP_ID__/data/images:/var/www/html/images
+      - /Volume1/DockerAppData/__APP_ID__/data/sqlite:/var/www/data
+    # Web interface only (80 inside the container,
+    # Apache's port in the official image).
+    ports:
+      - "18192:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No credential is packaged and no account is
+    # pre-created. On first start MediaWiki has no
+    # configuration yet, so whoever opens the app
+    # first runs the installer and creates the
+    # administrator: open the app and complete the
+    # installer immediately after installing, choose
+    # SQLite (keep the default data directory), then
+    # download the generated LocalSettings.php and
+    # put it in the config subfolder of the app data
+    # folder (see the .lang, disclosed in all 26
+    # languages). The installer records the server
+    # URL it was reached at in LocalSettings.php, so
+    # install from the address the wiki will keep.
+    # Uploads are off unless enabled in the
+    # installer options or LocalSettings.php, and
+    # only the extensions bundled in the image can
+    # be used; extra extensions cannot be added.
+    # The entrypoint wrapper creates the data
+    # subfolders, hands them to www-data (the user
+    # Apache/PHP runs as) and symlinks
+    # LocalSettings.php from the config subfolder
+    # into the document root, then execs the image
+    # entrypoint. It serves plain HTTP, so use it
+    # only on a trusted LAN and never expose it to
+    # the internet (see the .lang).
+    entrypoint: ["sh", "-c", "mkdir -p /mw-config /var/www/html/images /var/www/data; chown www-data:www-data /mw-config /var/www/html/images /var/www/data 2>/dev/null || true; ln -sfn /mw-config/LocalSettings.php /var/www/html/LocalSettings.php; exec docker-php-entrypoint apache2-foreground"]
+    healthcheck:
+      # The image ships no healthcheck of its own, so
+      # the compose adds one probing the front page
+      # with curl (present in the image): it answers
+      # 200 both before installation (the setup page)
+      # and after (the wiki main page). Proxy
+      # variables are unset first so the probe always
+      # goes directly to loopback. Verified live:
+      # exit 0 against the running server, exit 1
+      # against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -fsS http://127.0.0.1/ >/dev/null 2>&1 || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18192
+    protocol: http

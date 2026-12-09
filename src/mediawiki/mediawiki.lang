@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the MediaWiki TOS 7 Docker application.
+# File name MUST be: mediawiki.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki 是在您的 TerraMaster NAS 单个容器中运行的维基软件，基于官方 mediawiki Docker Hub 容器镜像（带 Apache，GPL-2.0-or-later）打包。在安装程序中选择 SQLite（保留默认数据目录）则无需外部数据库。配置（LocalSettings.php）、上传的图片和 SQLite 数据库保存在应用数据文件夹中。没有默认密码：安装后请立即打开应用并运行安装程序创建管理员，因为先访问的人可能抢先完成设置；然后下载生成的 LocalSettings.php 并放入应用数据文件夹的 config 子文件夹。SQLite 适合小型维基；上传功能默认关闭，需启用后才能使用，且无法添加额外扩展。未加密的 HTTP：仅在可信局域网中使用，切勿暴露到互联网。首次下载约 354 MB。"
+
+[zh-hk]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki 是在您的 TerraMaster NAS 單個容器中運行的維基軟件，基於官方 mediawiki Docker Hub 容器映像（帶 Apache，GPL-2.0-or-later）打包。在安裝程式中選擇 SQLite（保留預設資料目錄）則無需外部資料庫。設定（LocalSettings.php）、上傳的圖片和 SQLite 資料庫儲存在應用程式資料夾中。沒有預設密碼：安裝後請立即開啟應用程式並運行安裝程式建立管理員，因為先存取的人可能搶先完成設定；然後下載產生的 LocalSettings.php 並放入應用程式資料夾的 config 子資料夾。SQLite 適合小型維基；上傳功能預設關閉，需啟用後才能使用，且無法新增額外擴充功能。未加密的 HTTP：僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 354 MB。"
+
+[en-us]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki is wiki software in a single container on your TerraMaster NAS, packaged from the official mediawiki Docker Hub container image with Apache (GPL-2.0-or-later). No external database is needed if you choose SQLite in the installer (keep its default data directory). Configuration (LocalSettings.php), uploaded images and the SQLite database are stored in the app data folder. There is no default password: open the app immediately after installing and run the installer to create the administrator, because anyone who reaches it first could claim the setup; then download the generated LocalSettings.php and put it in the config subfolder of the app data folder. SQLite suits small wikis; uploads are off unless enabled, and extra extensions cannot be added. Unencrypted HTTP: trusted LAN only, never expose it to the internet. First download about 354 MB."
+
+[ko-kr]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki는 TerraMaster NAS의 단일 컨테이너에서 실행되는 위키 소프트웨어로, Apache를 포함한 공식 mediawiki Docker Hub 컨테이너 이미지로 패키징되었습니다(GPL-2.0-or-later). 설치 프로그램에서 SQLite를 선택하면(기본 데이터 디렉터리 유지) 외부 데이터베이스가 필요 없습니다. 설정(LocalSettings.php), 업로드된 이미지, SQLite 데이터베이스는 앱 데이터 폴더에 저장됩니다. 기본 비밀번호는 없습니다. 먼저 접근한 사람이 설정을 차지할 수 있으므로 설치 직후 앱을 열어 설치 프로그램을 실행해 관리자를 만들고, 생성된 LocalSettings.php를 다운로드해 앱 데이터 폴더의 config 하위 폴더에 넣으세요. SQLite는 소규모 위키에 적합합니다. 업로드는 활성화하지 않으면 꺼져 있으며 추가 확장은 넣을 수 없습니다. 암호화되지 않은 HTTP이므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드는 약 354 MB입니다."
+
+[ja-jp]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki は TerraMaster NAS 上の単一コンテナで動くウィキソフトウェアで、Apache 同梱の公式 mediawiki Docker Hub コンテナイメージからパッケージングされています（GPL-2.0-or-later）。インストーラで SQLite を選び、既定のデータディレクトリのままにすれば外部データベースは不要です。設定（LocalSettings.php）、アップロード画像、SQLite データベースはアプリデータフォルダに保存されます。既定パスワードはありません。先にアクセスした人がセットアップを奪えるため、インストール直後にアプリを開いてインストーラを実行し管理者を作成し、生成された LocalSettings.php をダウンロードしてアプリデータフォルダの config サブフォルダに入れてください。SQLite は小規模ウィキ向けです。アップロードは有効化しない限り無効で、追加の拡張機能は入れられません。平文 HTTP のため信頼できる LAN のみで使い、インターネットに公開しないでください。初回ダウンロードは約 354 MB です。"
+
+[de-de]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki ist eine Wiki-Software in einem einzigen Container auf Ihrem TerraMaster NAS, gepackt aus dem offiziellen mediawiki Docker-Hub-Container-Image mit Apache (GPL-2.0-or-later). Keine externe Datenbank ist nötig, wenn Sie im Installer SQLite wählen (Standard-Datenverzeichnis behalten). Konfiguration (LocalSettings.php), hochgeladene Bilder und die SQLite-Datenbank werden im App-Datenordner gespeichert. Es gibt kein Standardpasswort: Öffnen Sie die App sofort nach der Installation und führen Sie den Installer aus, um den Administrator zu erstellen, denn wer sie zuerst erreicht, könnte die Einrichtung übernehmen; laden Sie dann die erzeugte LocalSettings.php herunter und legen Sie sie in den config-Unterordner des App-Datenordners. SQLite eignet sich für kleine Wikis; Uploads sind deaktiviert, sofern nicht aktiviert, und zusätzliche Erweiterungen können nicht hinzugefügt werden. Unverschlüsseltes HTTP: nur in einem vertrauenswürdigen LAN verwenden und niemals dem Internet aussetzen. Erster Download etwa 354 MB."
+
+[fr-fr]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki est un logiciel wiki dans un seul conteneur sur votre NAS TerraMaster, empaqueté à partir de l'image de conteneur officielle mediawiki de Docker Hub avec Apache (GPL-2.0-or-later). Aucune base de données externe n'est requise si vous choisissez SQLite dans l'installateur (conservez son répertoire de données par défaut). La configuration (LocalSettings.php), les images téléversées et la base SQLite sont stockées dans le dossier de données de l'application. Il n'y a pas de mot de passe par défaut : ouvrez l'application immédiatement après l'installation et lancez l'installateur pour créer l'administrateur, car quiconque y accède en premier pourrait s'approprier la configuration ; téléchargez ensuite le fichier LocalSettings.php généré et placez-le dans le sous-dossier config du dossier de données. SQLite convient aux petits wikis ; les téléversements sont désactivés sauf activation, et aucune extension supplémentaire ne peut être ajoutée. HTTP non chiffré : LAN de confiance uniquement, ne l'exposez jamais à Internet. Premier téléchargement environ 354 Mo."
+
+[it-it]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki è un software wiki in un singolo container sul tuo NAS TerraMaster, impacchettato dall'immagine container ufficiale mediawiki di Docker Hub con Apache (GPL-2.0-or-later). Non serve alcun database esterno se scegli SQLite nell'installer (mantieni la directory dati predefinita). Configurazione (LocalSettings.php), immagini caricate e database SQLite sono salvati nella cartella dati dell'app. Non c'è una password predefinita: apri l'app subito dopo l'installazione ed esegui l'installer per creare l'amministratore, perché chi la raggiunge per primo potrebbe appropriarsi della configurazione; poi scarica il file LocalSettings.php generato e mettilo nella sottocartella config della cartella dati. SQLite è adatto a wiki piccoli; i caricamenti sono disattivati se non abilitati e non si possono aggiungere estensioni extra. HTTP non cifrato: solo su una LAN fidata, non esporlo mai a Internet. Primo download circa 354 MB."
+
+[es-es]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki es un software wiki en un único contenedor en tu NAS TerraMaster, empaquetado desde la imagen de contenedor oficial mediawiki de Docker Hub con Apache (GPL-2.0-or-later). No se necesita ninguna base de datos externa si eliges SQLite en el instalador (mantén su directorio de datos predeterminado). La configuración (LocalSettings.php), las imágenes subidas y la base de datos SQLite se guardan en la carpeta de datos de la aplicación. No hay contraseña predeterminada: abre la aplicación inmediatamente después de instalarla y ejecuta el instalador para crear el administrador, porque quien llegue primero podría quedarse con la configuración; luego descarga el archivo LocalSettings.php generado y ponlo en la subcarpeta config de la carpeta de datos. SQLite es adecuado para wikis pequeños; las subidas están desactivadas salvo que se activen, y no se pueden añadir extensiones extra. HTTP sin cifrar: solo en una LAN de confianza, nunca lo expongas a Internet. Primera descarga de unos 354 MB."
+
+[hu-hu]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "A MediaWiki wiki szoftver egyetlen konténerben a TerraMaster NAS-án, a hivatalos mediawiki Docker Hub konténerképből csomagolva Apache-val (GPL-2.0-or-later). Nincs szükség külső adatbázisra, ha a telepítőben az SQLite-ot választja (tartsa meg az alapértelmezett adatkönyvtárat). A konfiguráció (LocalSettings.php), a feltöltött képek és az SQLite adatbázis az alkalmazás adatmappájában tárolódnak. Nincs alapértelmezett jelszó: telepítés után azonnal nyissa meg az alkalmazást, és futtassa a telepítőt a rendszergazda létrehozásához, mert aki először éri el, átveheti a beállítást; ezután töltse le a létrehozott LocalSettings.php fájlt, és tegye az adatmappa config almappájába. Az SQLite kis wikikhez alkalmas; a feltöltés engedélyezés nélkül ki van kapcsolva, és további bővítmények nem adhatók hozzá. Titkosítatlan HTTP: csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Első letöltés körülbelül 354 MB."
+
+[pl-pl]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki to oprogramowanie wiki w jednym kontenerze na Twoim NAS TerraMaster, spakowane z oficjalnego obrazu kontenera mediawiki z Docker Hub z Apache (GPL-2.0-or-later). Zewnętrzna baza danych nie jest potrzebna, jeśli w instalatorze wybierzesz SQLite (zachowaj domyślny katalog danych). Konfiguracja (LocalSettings.php), przesłane obrazy i baza SQLite są przechowywane w folderze danych aplikacji. Nie ma domyślnego hasła: otwórz aplikację natychmiast po instalacji i uruchom instalator, aby utworzyć administratora, ponieważ każdy, kto dotrze do niej pierwszy, mógłby przejąć konfigurację; następnie pobierz wygenerowany plik LocalSettings.php i umieść go w podfolderze config folderu danych. SQLite nadaje się do małych wiki; przesyłanie jest wyłączone, dopóki nie zostanie włączone, a dodatkowych rozszerzeń nie można dodać. Nieszyfrowane HTTP: tylko w zaufanej sieci LAN, nigdy nie wystawiaj go do internetu. Pierwsze pobranie około 354 MB."
+
+[tr-tr]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan bir wiki yazılımıdır; Apache içeren resmi mediawiki Docker Hub kapsayıcı görüntüsünden paketlenmiştir (GPL-2.0-or-later). Kurulum programında SQLite'ı seçerseniz (varsayılan veri dizinini koruyun) harici veritabanı gerekmez. Yapılandırma (LocalSettings.php), yüklenen resimler ve SQLite veritabanı uygulama veri klasöründe saklanır. Varsayılan parola yoktur: kurulumdan hemen sonra uygulamayı açıp yöneticiyi oluşturmak için kurulum programını çalıştırın, çünkü önce ulaşan kişi kurulumu ele geçirebilir; ardından oluşturulan LocalSettings.php dosyasını indirip veri klasörünün config alt klasörüne koyun. SQLite küçük wikiler için uygundur; yüklemeler etkinleştirilmedikçe kapalıdır ve ek uzantılar eklenemez. Şifresiz HTTP: yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 354 MB."
+
+[ru-ru]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki — вики-программа в одном контейнере на вашем NAS TerraMaster, упакованная из официального образа контейнера mediawiki с Docker Hub с Apache (GPL-2.0-or-later). Внешняя база данных не нужна, если в установщике выбрать SQLite (оставьте каталог данных по умолчанию). Конфигурация (LocalSettings.php), загруженные изображения и база SQLite хранятся в папке данных приложения. Пароля по умолчанию нет: откройте приложение сразу после установки и запустите установщик, чтобы создать администратора, потому что тот, кто доберётся первым, может перехватить настройку; затем скачайте созданный LocalSettings.php и поместите его в подпапку config папки данных. SQLite подходит для небольших вики; загрузки отключены, пока не включены, а дополнительные расширения добавить нельзя. Нешифрованный HTTP: только в доверенной локальной сети, никогда не открывайте в интернет. Первая загрузка около 354 МБ."
+
+[pt-pt]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "O MediaWiki é um software wiki num único contentor no seu NAS TerraMaster, empacotado a partir da imagem de contentor oficial mediawiki do Docker Hub com Apache (GPL-2.0-or-later). Não é necessária nenhuma base de dados externa se escolher SQLite no instalador (mantenha o diretório de dados predefinido). A configuração (LocalSettings.php), as imagens carregadas e a base de dados SQLite são guardadas na pasta de dados da aplicação. Não há palavra-passe predefinida: abra a aplicação imediatamente após a instalação e execute o instalador para criar o administrador, porque quem lá chegar primeiro pode ficar com a configuração; depois transfira o LocalSettings.php gerado e coloque-o na subpasta config da pasta de dados. O SQLite é adequado para wikis pequenos; os carregamentos estão desativados salvo se forem ativados, e não é possível adicionar extensões extra. HTTP não cifrado: apenas numa LAN de confiança, nunca o exponha à Internet. Primeira transferência de cerca de 354 MB."
+
+[cs-cz]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki je wiki software v jediném kontejneru na vašem NAS TerraMaster, zabalený z oficiálního kontejnerového obrazu mediawiki z Docker Hub s Apache (GPL-2.0-or-later). Externí databáze není potřeba, pokud v instalátoru zvolíte SQLite (ponechte výchozí datový adresář). Konfigurace (LocalSettings.php), nahrané obrázky a databáze SQLite jsou uloženy ve složce dat aplikace. Výchozí heslo neexistuje: ihned po instalaci aplikaci otevřete a spusťte instalátor pro vytvoření správce, protože kdokoli se k ní dostane první, mohl by nastavení převzít; poté stáhněte vygenerovaný soubor LocalSettings.php a vložte jej do podsložky config datové složky. SQLite se hodí pro malé wiki; nahrávání je vypnuté, dokud není povoleno, a další rozšíření nelze přidat. Nešifrované HTTP: pouze v důvěryhodné síti LAN, nikdy jej nevystavujte internetu. První stažení asi 354 MB."
+
+[da-dk]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki er wiki-software i en enkelt container på din TerraMaster NAS, pakket fra det officielle mediawiki Docker Hub-containerimage med Apache (GPL-2.0-or-later). Ingen ekstern database er nødvendig, hvis du vælger SQLite i installationsprogrammet (behold dets standard datamappe). Konfiguration (LocalSettings.php), uploadede billeder og SQLite-databasen gemmes i appens datamappe. Der er ingen standardadgangskode: Åbn appen straks efter installationen, og kør installationsprogrammet for at oprette administratoren, fordi enhver, der når den først, kunne overtage opsætningen; download derefter den genererede LocalSettings.php, og læg den i undermappen config i datamappen. SQLite passer til små wikier; uploads er slået fra, medmindre de aktiveres, og ekstra udvidelser kan ikke tilføjes. Ukrypteret HTTP: kun på et betroet LAN, udsæt den aldrig for internettet. Første download cirka 354 MB."
+
+[nl-nl]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki is wiki-software in één container op uw TerraMaster NAS, verpakt uit de officiële mediawiki Docker Hub-containerimage met Apache (GPL-2.0-or-later). Er is geen externe database nodig als u in het installatieprogramma SQLite kiest (behoud de standaard datamap). Configuratie (LocalSettings.php), geüploade afbeeldingen en de SQLite-database worden opgeslagen in de datamap van de app. Er is geen standaardwachtwoord: open de app onmiddellijk na installatie en voer het installatieprogramma uit om de beheerder aan te maken, want wie er als eerste bij kan, zou de installatie kunnen overnemen; download daarna het gegenereerde LocalSettings.php en zet het in de submap config van de datamap. SQLite is geschikt voor kleine wiki's; uploads staan uit tenzij ingeschakeld, en extra extensies kunnen niet worden toegevoegd. Onversleutelde HTTP: alleen op een vertrouwd LAN, stel het nooit bloot aan internet. Eerste download ongeveer 354 MB."
+
+[nb-no]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki er wiki-programvare i én container på din TerraMaster NAS, pakket fra det offisielle mediawiki Docker Hub-containerbildet med Apache (GPL-2.0-or-later). Ingen ekstern database er nødvendig hvis du velger SQLite i installasjonsprogrammet (behold standard datamappe). Konfigurasjon (LocalSettings.php), opplastede bilder og SQLite-databasen lagres i appens datamappe. Det finnes ikke noe standardpassord: Åpne appen umiddelbart etter installasjon og kjør installasjonsprogrammet for å opprette administratoren, fordi den som når den først, kan overta oppsettet; last deretter ned den genererte LocalSettings.php og legg den i undermappen config i datamappen. SQLite passer for små wikier; opplastinger er av med mindre de aktiveres, og ekstra utvidelser kan ikke legges til. Ukryptert HTTP: kun på et pålitelig LAN, eksponer den aldri for internett. Første nedlasting cirka 354 MB."
+
+[sv-se]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki är wiki-programvara i en enda container på din TerraMaster NAS, paketerad från den officiella mediawiki Docker Hub-containeravbilden med Apache (GPL-2.0-or-later). Ingen extern databas behövs om du väljer SQLite i installationsprogrammet (behåll dess standard datamapp). Konfiguration (LocalSettings.php), uppladdade bilder och SQLite-databasen lagras i appens datamapp. Det finns inget standardlösenord: Öppna appen omedelbart efter installationen och kör installationsprogrammet för att skapa administratören, eftersom den som når den först kan ta över installationen; ladda sedan ner den genererade LocalSettings.php och lägg den i undermappen config i datamappen. SQLite passar för små wikier; uppladdningar är avstängda om de inte aktiveras, och extra tillägg kan inte läggas till. Okrypterad HTTP: endast på ett betrott LAN, exponera den aldrig mot internet. Första nedladdning cirka 354 MB."
+
+[el-gr]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "Το MediaWiki είναι λογισμικό wiki σε ένα μόνο container στο TerraMaster NAS σας, συσκευασμένο από την επίσημη εικόνα container mediawiki του Docker Hub με Apache (GPL-2.0-or-later). Δεν χρειάζεται εξωτερική βάση δεδομένων αν επιλέξετε SQLite στο πρόγραμμα εγκατάστασης (κρατήστε τον προεπιλεγμένο κατάλογο δεδομένων). Η διαμόρφωση (LocalSettings.php), οι ανεβασμένες εικόνες και η βάση SQLite αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής. Δεν υπάρχει προεπιλεγμένος κωδικός: ανοίξτε την εφαρμογή αμέσως μετά την εγκατάσταση και εκτελέστε το πρόγραμμα εγκατάστασης για να δημιουργήσετε τον διαχειριστή, επειδή όποιος φτάσει πρώτος θα μπορούσε να αναλάβει τη ρύθμιση· έπειτα κατεβάστε το παραγόμενο LocalSettings.php και βάλτε το στον υποφάκελο config του φακέλου δεδομένων. Η SQLite ταιριάζει σε μικρά wiki· οι μεταφορτώσεις είναι απενεργοποιημένες εκτός αν ενεργοποιηθούν, και δεν μπορούν να προστεθούν επιπλέον επεκτάσεις. Μη κρυπτογραφημένο HTTP: μόνο σε αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 354 MB."
+
+[ro-ro]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki este un software wiki într-un singur container pe NAS-ul dvs. TerraMaster, împachetat din imaginea oficială de container mediawiki de pe Docker Hub cu Apache (GPL-2.0-or-later). Nu este necesară nicio bază de date externă dacă alegeți SQLite în instalator (păstrați directorul de date implicit). Configurația (LocalSettings.php), imaginile încărcate și baza de date SQLite sunt stocate în folderul de date al aplicației. Nu există o parolă implicită: deschideți aplicația imediat după instalare și rulați instalatorul pentru a crea administratorul, deoarece oricine ajunge primul ar putea prelua configurarea; apoi descărcați fișierul LocalSettings.php generat și puneți-l în subfolderul config al folderului de date. SQLite este potrivit pentru wiki-uri mici; încărcările sunt dezactivate dacă nu sunt activate, iar extensii suplimentare nu pot fi adăugate. HTTP necriptat: numai într-un LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare aproximativ 354 MB."
+
+[th-th]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki เป็นซอฟต์แวร์วิกิในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ บรรจุจากอิมเมจคอนเทนเนอร์ mediawiki อย่างเป็นทางการบน Docker Hub พร้อม Apache (GPL-2.0-or-later) ไม่จำเป็นต้องใช้ฐานข้อมูลภายนอกหากคุณเลือก SQLite ในตัวติดตั้ง (เก็บไดเรกทอรีข้อมูลเริ่มต้นไว้) การกำหนดค่า (LocalSettings.php) รูปภาพที่อัปโหลด และฐานข้อมูล SQLite จะถูกเก็บไว้ในโฟลเดอร์ข้อมูลของแอป ไม่มีรหัสผ่านเริ่มต้น: เปิดแอปทันทีหลังติดตั้งและเรียกใช้ตัวติดตั้งเพื่อสร้างผู้ดูแลระบบ เพราะใครก็ตามที่เข้าถึงก่อนอาจแย่งการตั้งค่าไปได้ จากนั้นดาวน์โหลด LocalSettings.php ที่สร้างขึ้นและใส่ไว้ในโฟลเดอร์ย่อย config ของโฟลเดอร์ข้อมูล SQLite เหมาะสำหรับวิกิขนาดเล็ก การอัปโหลดจะปิดอยู่เว้นแต่จะเปิดใช้งาน และไม่สามารถเพิ่มส่วนขยายเพิ่มเติมได้ HTTP ที่ไม่เข้ารหัส: ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดเผยต่ออินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 354 MB"
+
+[vi-vn]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki là phần mềm wiki trong một container duy nhất trên NAS TerraMaster của bạn, được đóng gói từ image container mediawiki chính thức trên Docker Hub kèm Apache (GPL-2.0-or-later). Không cần cơ sở dữ liệu bên ngoài nếu bạn chọn SQLite trong trình cài đặt (giữ thư mục dữ liệu mặc định). Cấu hình (LocalSettings.php), hình ảnh đã tải lên và cơ sở dữ liệu SQLite được lưu trong thư mục dữ liệu của ứng dụng. Không có mật khẩu mặc định: hãy mở ứng dụng ngay sau khi cài đặt và chạy trình cài đặt để tạo quản trị viên, vì bất kỳ ai truy cập trước đều có thể chiếm quyền thiết lập; sau đó tải xuống LocalSettings.php đã tạo và đặt vào thư mục con config của thư mục dữ liệu. SQLite phù hợp với wiki nhỏ; tải lên bị tắt trừ khi được bật, và không thể thêm tiện ích mở rộng. HTTP không mã hóa: chỉ dùng trong LAN đáng tin cậy, không bao giờ phơi bày ra internet. Lần tải đầu tiên khoảng 354 MB."
+
+[id-id]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki adalah perangkat lunak wiki dalam satu kontainer di NAS TerraMaster Anda, dikemas dari image kontainer mediawiki resmi di Docker Hub dengan Apache (GPL-2.0-or-later). Tidak perlu basis data eksternal jika Anda memilih SQLite di penginstal (pertahankan direktori data bawaannya). Konfigurasi (LocalSettings.php), gambar yang diunggah, dan basis data SQLite disimpan di folder data aplikasi. Tidak ada kata sandi bawaan: buka aplikasi segera setelah menginstal dan jalankan penginstal untuk membuat administrator, karena siapa pun yang mencapainya lebih dulu dapat mengambil alih penyiapan; lalu unduh LocalSettings.php yang dihasilkan dan letakkan di subfolder config pada folder data. SQLite cocok untuk wiki kecil; unggahan mati kecuali diaktifkan, dan ekstensi tambahan tidak dapat ditambahkan. HTTP tidak terenkripsi: hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 354 MB."
+
+[ar-sa]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki هو برنامج ويكي في حاوية واحدة على جهاز TerraMaster NAS الخاص بك، مُحزَّم من صورة حاوية mediawiki الرسمية على Docker Hub مع Apache (GPL-2.0-or-later). لا حاجة إلى قاعدة بيانات خارجية إذا اخترت SQLite في المثبّت (احتفظ بدليل البيانات الافتراضي). تُحفظ الإعدادات (LocalSettings.php) والصور المرفوعة وقاعدة بيانات SQLite في مجلد بيانات التطبيق. لا توجد كلمة مرور افتراضية: افتح التطبيق فورًا بعد التثبيت وشغّل المثبّت لإنشاء المسؤول، لأن أي شخص يصل إليه أولًا قد يستولي على الإعداد؛ ثم نزّل ملف LocalSettings.php الذي تم إنشاؤه وضعه في المجلد الفرعي config داخل مجلد البيانات. SQLite مناسب للويكيات الصغيرة؛ الرفع متوقف ما لم يُفعَّل، ولا يمكن إضافة امتدادات إضافية. HTTP غير مشفر: على شبكة LAN موثوقة فقط، ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 354 MB."
+
+[he-il]
+name = "MediaWiki"
+auth = "__PUBLISHER__"
+descript = "MediaWiki היא תוכנת ויקי במכולה אחת על ה-NAS TerraMaster שלך, ארוזה מתמונת המכולה הרשמית mediawiki ב-Docker Hub עם Apache (GPL-2.0-or-later). אין צורך במסד נתונים חיצוני אם בוחרים SQLite במתקין (שמור על ספריית הנתונים המוגדרת כברירת מחדל). התצורה (LocalSettings.php), התמונות שהועלו ומסד הנתונים SQLite נשמרים בתיקיית הנתונים של היישום. אין סיסמת ברירת מחדל: פתח את היישום מיד לאחר ההתקנה והפעל את המתקין כדי ליצור את המנהל, כי כל מי שיגיע אליו ראשון עלול להשתלט על ההתקנה; לאחר מכן הורד את LocalSettings.php שנוצר ושים אותו בתיקיית המשנה config של תיקיית הנתונים. SQLite מתאים לוויקים קטנים; העלאות כבויות אלא אם הופעלו, ולא ניתן להוסיף הרחבות נוספות. HTTP לא מוצפן: רק ב-LAN מהימן, לעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-354 MB."
